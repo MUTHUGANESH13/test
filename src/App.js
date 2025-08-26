@@ -5,7 +5,7 @@ import GateList from "./components/GateList";
 function App() {
   return (
     <div>
-      <h1>Railway Gate Tracker</h1>
+      <h1>/h1>
       <GateList />
     </div>
   );
